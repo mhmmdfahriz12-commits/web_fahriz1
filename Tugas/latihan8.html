@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2 align="center" style="color: purple;">Free Registration</h2>
+
+  <form action="#" method="post">
+    <table align="center" cellpadding="5" cellspacing="0">
+      <tr>
+        <td>Nama</td>
+        <td><input type="text" name="nama" required></td>
+      </tr>
+      <tr>
+        <td>Tgl Lahir</td>
+        <td>
+          <input type="text" name="tgl" size="2" placeholder> /
+          <input type="text" name="bln" size="2" placeholder> /
+          <input type="text" name="thn" size="4" placeholder> /
+        </td>
+      </tr>
+      <tr>
+        <td>Alamat :</td>
+        <td><textarea name="alamat" cols="30" rows="3"></textarea></td>
+      </tr>
+      <tr>
+        <td>Kota :</td>
+        <td><input type="text" name="kota"></td>
+      </tr>
+      <tr>
+        <td>Pekerjaan :</td>
+        <td>
+          <select name="pekerjaan">
+            <option value="Tani">Tani</option>
+            <option value="Guru">Guru</option>
+            <option value="Pelajar">Pelajar</option>
+            <option value="Wiraswasta">Wiraswasta</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Jenis Kelamin :</td>
+        <td>
+          <input type="radio" name="jk" value="Laki-Laki"> Laki-Laki
+          <input type="radio" name="jk" value="Perempuan"> Perempuan
+        </td>
+      </tr>
+      <tr>
+        <td>Hobby :</td>
+        <td>
+          <input type="checkbox" name="hobby" value="Reading"> Reading<br>
+          <input type="checkbox" name="" value="Sport"> Sport<br>
+          <input type="checkbox" name="hobby" value="Singing"> Singing<br>
+          <input type="checkbox" name="hobby" vhobbyalue="Traveling"> Traveling
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td>
+          <input type="submit" value="Kirim">
+          <input type="reset" value="Cancel">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

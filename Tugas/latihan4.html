@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Multimedia</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      background-color: #f2f2f2;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #003399;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #333;
+      margin-top: 25px;
+    }
+
+    img {
+      width: 300px;
+      height: auto;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    audio, video {
+      margin-top: 15px;
+      width: 320px;
+      border-radius: 4px;
+    }
+
+    button {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin: 5px;
+    }
+
+    button:hover {
+      background-color: #004c99;
+    }
+  </style>
+</head>
+<body>
+  <h1>Latihan Multimedia</h1>
+
+  <h2>Gambar</h2>
+  <img src="fahriz4.jpg" alt="Foto Pembalap">
+
+  <h2>Suara</h2>
+  <audio controls>
+    <source src="fahriz1.mp4" type="audio/mpeg">
+    Browser anda tidak mendukung pemutar audio.
+  </audio>
+
+  <h2>Video</h2>
+  <video id="video1" width="400" controls>
+    <source src="fahriz1.mp4" type="video/mp4">
+    Browser anda tidak mendukung pemutar video.
+  </video>
+  <br>
+  <button onclick="playPause()">Play / Pause</button>
+  <button onclick="changeSpeed()">Speed (1x / 1.5x / 2x)</button>
+
+  <script>
+    let video = document.getElementById("video1");
+    let speed = 1;
+
+    function playPause() {
+      if (video.paused)
+        video.play();
+      else
+        video.pause();
+    }
+
+    function changeSpeed() {
+      if (speed === 1) {
+        speed = 1.5;
+      } else if (speed === 1.5) {
+        speed = 2;
+      } else {
+        speed = 1;
+      }
+      video.playbackRate = speed;
+      alert("Kecepatan video: " + speed + "x");
+    }
+  </script>
+</body>
+</html>
